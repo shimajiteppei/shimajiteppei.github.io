@@ -8,6 +8,9 @@ search:
 
 [osmos::feed](https://github.com/osmoscraft/osmosfeed)を参考に、GitHub Actionsで定期的にRSSを購読しています。
 
+### 20261128
+
+
 ### 20261127
 
 
@@ -197,12 +200,5 @@ search:
 
 
 - [Java Secure Coding Guidelines](https://inside.java/2026/10/28/java-secure-coding-guidelines/)
-
-
-### 20261027
-
-
-- [Quality Outreach Heads-up - JDK 28: Value Classes](https://inside.java/2026/10/27/quality-heads-up/)
-- [Variadic Generics Micro Survey results](https://blog.rust-lang.org/inside-rust/2026/10/27/variadic-generics-micro-survey-results/)
 
 
