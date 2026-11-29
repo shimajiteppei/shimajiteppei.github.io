@@ -8,6 +8,12 @@ search:
 
 [osmos::feed](https://github.com/osmoscraft/osmosfeed)を参考に、GitHub Actionsで定期的にRSSを購読しています。
 
+### 20261129
+
+
+- [Transforming JVM Memory Troubleshooting: AI Agents and LangChain4j in Action](https://inside.java/2026/11/29/jvm-memory-debugging/)
+
+
 ### 20261128
 
 
@@ -194,11 +200,5 @@ search:
 
 
 - [Episode 73 “Immutable Data Beyond Value Classes” [AtA]](https://inside.java/2026/10/29/podcast-073/)
-
-
-### 20261028
-
-
-- [Java Secure Coding Guidelines](https://inside.java/2026/10/28/java-secure-coding-guidelines/)
 
 
