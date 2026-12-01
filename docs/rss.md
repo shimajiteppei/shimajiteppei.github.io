@@ -8,6 +8,16 @@ search:
 
 [osmos::feed](https://github.com/osmoscraft/osmosfeed)を参考に、GitHub Actionsで定期的にRSSを購読しています。
 
+### 20261201
+
+
+### 20261130
+
+
+- [Kodee’s Kotlin Roundup: Build Your Next App With One Prompt, a New Coroutines Course, and Kotlin on LinkedIn](https://blog.jetbrains.com/kotlin/2026/11/kodee-s-kotlin-roundup-build-your-next-app-with-one-prompt-a-new-coroutines-course-and-kotlin-on-linkedin/)
+- [JDK 28: jlink strip-debug Plugin Filters External Debug Symbols - Quality Outreach Heads-up](https://inside.java/2026/11/30/quality-heads-up/)
+
+
 ### 20261129
 
 
@@ -187,18 +197,5 @@ search:
 
 
 ### 20261031
-
-
-### 20261030
-
-
-- [Kodee’s Kotlin Roundup: Shipaton 2026 Winners, Kotlin 2.5.0-Beta2, and KotlinConf 2027](https://blog.jetbrains.com/kotlin/2026/10/kodee-s-kotlin-roundup-shipaton-2026-winners-kotlin-2-5-0-beta2-and-kotlinconf-2027/)
-- [JDK 27 G1/Parallel/Serial GC changes](https://inside.java/2026/10/30/jdk27-gc-changes/)
-
-
-### 20261029
-
-
-- [Episode 73 “Immutable Data Beyond Value Classes” [AtA]](https://inside.java/2026/10/29/podcast-073/)
 
 
