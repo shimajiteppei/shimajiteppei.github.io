@@ -8,7 +8,17 @@ search:
 
 [osmos::feed](https://github.com/osmoscraft/osmosfeed)を参考に、GitHub Actionsで定期的にRSSを購読しています。
 
+### 20261202
+
+
+- [Java Next - From Valhalla to Leyden, from Babylon to Panama, from Amber to Detroit](https://inside.java/2026/12/01/devoxxbelgium-java-next/)
+- [Install Ubuntu on NVIDIA RTX Spark](https://ubuntu.com//blog/ubuntu-on-nvidia-rtx-spark)
+
+
 ### 20261201
+
+
+- [Compose Multiplatform 1.13.0 Released](https://blog.jetbrains.com/kotlin/2026/12/compose-multiplatform-1-13-0/)
 
 
 ### 20261130
@@ -194,8 +204,5 @@ search:
 
 
 ### 20261101
-
-
-### 20261031
 
 
