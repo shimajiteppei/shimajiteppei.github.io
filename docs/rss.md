@@ -8,6 +8,19 @@ search:
 
 [osmos::feed](https://github.com/osmoscraft/osmosfeed)を参考に、GitHub Actionsで定期的にRSSを購読しています。
 
+### 20261203
+
+
+- [What Spring AI Agent Means for Koog Users](https://blog.jetbrains.com/kotlin/2026/12/what-spring-ai-agent-means-for-koog-users/)
+- [Spring AI Agent for Java and Kotlin: The Next Step in the JetBrains–Spring Partnership](https://blog.jetbrains.com/kotlin/2026/12/spring-ai-agent-for-java-and-kotlin-the-next-step-in-the-jetbrains-spring-partnership/)
+- [Kotlin 2.5.0 Released](https://blog.jetbrains.com/kotlin/2026/12/kotlin-2-5-0-released/)
+- [Value classes in Kotlin 2.5.0 and beyond](https://blog.jetbrains.com/kotlin/2026/12/value-classes-in-kotlin-2-5-0-and-beyond/)
+- [Handling Irreducibility in a Just-in-Time Compiler](https://inside.java/2026/12/03/irreducibility-in-jit/)
+- [Anthropic&#39;s cryptography papers: Separating the breakthrough from the panic](https://www.thoughtworks.com/insights/blog/security/anthropic-cryptography-papers-breakthrough-panic)
+- [When the clock is ticking: how vendor-backed OpenStack support put a cloud modernization effort back on track](https://ubuntu.com//blog/openstack-support-cloud-modernization)
+- [Snap your robot’s ROS 2 Lyrical apps on core26](https://ubuntu.com//blog/snap-your-robots-ros-2-lyrical-apps-on-core26)
+
+
 ### 20261202
 
 
@@ -201,8 +214,5 @@ search:
 
 - [Maintainer spotlight: Anthony Bolden (@Walnut356)](https://blog.rust-lang.org/inside-rust/2026/11/02/maintainer-spotlight-anthony-bolden-walnut356/)
 - [Fixes available in -proposed pocket for CVE-2026-98432](https://ubuntu.com//blog/fixes-available-in-proposed-pocket-for-cve-2026-98432)
-
-
-### 20261101
 
 
