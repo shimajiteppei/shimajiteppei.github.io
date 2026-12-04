@@ -8,6 +8,13 @@ search:
 
 [osmos::feed](https://github.com/osmoscraft/osmosfeed)を参考に、GitHub Actionsで定期的にRSSを購読しています。
 
+### 20261204
+
+
+- [Kotlin Ecosystem Security Digest #1](https://blog.jetbrains.com/kotlin/2026/12/kotlin-ecosystem-security-digest-1-copy/)
+- [JEP targeted to JDK 28: 548: Vector API (13th Incubator)](https://inside.java/2026/12/04/jep548-target-jdk28/)
+
+
 ### 20261203
 
 
@@ -207,12 +214,5 @@ search:
 
 
 - [Announcing rustup 1.29.3](https://blog.rust-lang.org/2026/11/03/Rustup-1.29.3/)
-
-
-### 20261102
-
-
-- [Maintainer spotlight: Anthony Bolden (@Walnut356)](https://blog.rust-lang.org/inside-rust/2026/11/02/maintainer-spotlight-anthony-bolden-walnut356/)
-- [Fixes available in -proposed pocket for CVE-2026-98432](https://ubuntu.com//blog/fixes-available-in-proposed-pocket-for-cve-2026-98432)
 
 
