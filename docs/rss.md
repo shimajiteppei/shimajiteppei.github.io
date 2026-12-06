@@ -8,6 +8,9 @@ search:
 
 [osmos::feed](https://github.com/osmoscraft/osmosfeed)を参考に、GitHub Actionsで定期的にRSSを購読しています。
 
+### 20261206
+
+
 ### 20261205
 
 
@@ -206,12 +209,5 @@ search:
 
 - [Episode 74 “Ask the Architects at Devoxx” [AtA]](https://inside.java/2026/11/05/podcast-074/)
 - [Ubuntu Pro is now available on AWS Deep Learning Amazon Machine Images (DLAMI)](https://ubuntu.com//blog/ubuntu-pro-available-on-dlami)
-- [CVE-2026-109518 APT vulnerability fixes available](https://ubuntu.com//blog/apt-vulnerability-fixes-available)
-
-
-### 20261104
-
-
-- [Project Detroit: From Foreign Libraries to Foreign Language Runtimes](https://inside.java/2026/11/04/devoxxbelgium-project-detroit/)
 
 
