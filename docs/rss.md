@@ -11,6 +11,7 @@ search:
 ### 20261208
 
 
+- [JDK 28: Discontinued Primitive Pattern Preview - Quality Outreach Heads-up](https://inside.java/2026/12/08/quality-heads-up/)
 - [Ubuntu for robotics demo part 1: installing and running a robot with ROS &amp;#038; snaps](https://ubuntu.com//blog/ubuntu-for-robotics-demo-part-1-installing-and-running-a-robot-with-ros-snaps)
 
 
