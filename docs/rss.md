@@ -8,6 +8,15 @@ search:
 
 [osmos::feed](https://github.com/osmoscraft/osmosfeed)を参考に、GitHub Actionsで定期的にRSSを購読しています。
 
+### 20261208
+
+
+- [Ubuntu for robotics demo part 1: installing and running a robot with ROS &amp;#038; snaps](https://ubuntu.com//blog/ubuntu-for-robotics-demo-part-1-installing-and-running-a-robot-with-ros-snaps)
+
+
+### 20261207
+
+
 ### 20261206
 
 
@@ -142,7 +151,6 @@ search:
 
 - [Why It Takes 3000 Commits to Bring Valhalla’s Value Objects to the JDK](https://inside.java/2026/11/16/devoxxbelgium-valhalla-value-objects/)
 - [Announcing Oracle WebLogic Server and Coherence 26](https://inside.java/2026/11/12/announcing-oracle-weblogic-server-and-coherence-26/)
-- [Episode 74 “Ask the Architects at Devoxx” [AtA]](https://inside.java/podcast/74/)
 - [Enabling the parallel frontend on nightly](https://blog.rust-lang.org/2026/11/16/enabling-parallel-frontend-on-nightly/)
 
 
@@ -194,20 +202,5 @@ search:
 
 
 ### 20261107
-
-
-### 20261106
-
-
-- [The Kotlin Multiplatform Contest Is Open: Win a Trip to KotlinConf](https://blog.jetbrains.com/kotlin/2026/11/kotlin-multiplatform-contest-2027/)
-- [Ubuntu Summit 26.10: Less than a week away!](https://ubuntu.com//blog/ubuntu-summit-26-10-less-than-a-week-away)
-- [The missing piece: bringing up to 15 years of support to Zephyr for microcontroller-based ECUs](https://ubuntu.com//blog/the-missing-piece-bringing-up-to-15-years-of-support-to-zephyr-for-microcontroller-based-ecus)
-
-
-### 20261105
-
-
-- [Episode 74 “Ask the Architects at Devoxx” [AtA]](https://inside.java/2026/11/05/podcast-074/)
-- [Ubuntu Pro is now available on AWS Deep Learning Amazon Machine Images (DLAMI)](https://ubuntu.com//blog/ubuntu-pro-available-on-dlami)
 
 
