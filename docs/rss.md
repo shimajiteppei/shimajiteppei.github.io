@@ -8,6 +8,19 @@ search:
 
 [osmos::feed](https://github.com/osmoscraft/osmosfeed)を参考に、GitHub Actionsで定期的にRSSを購読しています。
 
+### 20261210
+
+
+- [Anbox Cloud now supports multiple displays](https://ubuntu.com//blog/anbox-cloud-now-supports-multiple-displays)
+
+
+### 20261209
+
+
+- [Swift Export Goes Beta: A Swift API for Your Shared Kotlin Code](https://blog.jetbrains.com/kotlin/2026/12/swift-export-goes-beta/)
+- [JDK 28 Rampdown, Value Classes, and More Heads-up - Quality Outreach Newsletter](https://inside.java/2026/12/09/quality-heads-up/)
+
+
 ### 20261208
 
 
@@ -194,14 +207,5 @@ search:
 
 
 - [A Valhalla Ticker in One int](https://inside.java/2026/11/09/inside-java-ticker-value-class/)
-
-
-### 20261108
-
-
-- [Java and the Next Generation of Programming Models](https://inside.java/2026/11/08/devoxxbelgium-java-next-programming-models/)
-
-
-### 20261107
 
 
