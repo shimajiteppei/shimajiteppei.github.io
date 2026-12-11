@@ -8,9 +8,18 @@ search:
 
 [osmos::feed](https://github.com/osmoscraft/osmosfeed)を参考に、GitHub Actionsで定期的にRSSを購読しています。
 
+### 20261211
+
+
+- [A journey to zero-trust security in Charmed Apache Spark with Istio](https://ubuntu.com//blog/zero-trust-security-in-charmed-apache-spark-with-istio)
+
+
 ### 20261210
 
 
+- [Messaging in Microservices: A Beginner’s Guide to Apache Kafka](https://blog.jetbrains.com/kotlin/2026/12/messaging-in-microservices-a-beginner-s-guide-to-apache-kafka/)
+- [Big Runtimes Make Efficient Programs](https://inside.java/2026/12/10/devoxxbelgium-big-runtimes-efficient-program/)
+- [Leadership Council update (December 2026)](https://blog.rust-lang.org/inside-rust/2026/12/10/leadership-council-update/)
 - [Anbox Cloud now supports multiple displays](https://ubuntu.com//blog/anbox-cloud-now-supports-multiple-displays)
 
 
@@ -201,11 +210,5 @@ search:
 
 
 - [Tutorial: The G1 Garbage Collector](https://inside.java/2026/11/10/g1gc-tutorial/)
-
-
-### 20261109
-
-
-- [A Valhalla Ticker in One int](https://inside.java/2026/11/09/inside-java-ticker-value-class/)
 
 
