@@ -8,6 +8,9 @@ search:
 
 [osmos::feed](https://github.com/osmoscraft/osmosfeed)を参考に、GitHub Actionsで定期的にRSSを購読しています。
 
+### 20261213
+
+
 ### 20261212
 
 
@@ -202,13 +205,5 @@ search:
 
 
 - [Announcing Rust 1.100.0](https://blog.rust-lang.org/2026/11/12/Rust-1.100.0/)
-
-
-### 20261111
-
-
-- [Withdrawing the Primitive Patterns Preview Feature](https://inside.java/2026/11/11/withdraw-primitive-patterns-preview/)
-- [Google Summer of Code 2026 results](https://blog.rust-lang.org/2026/11/11/gsoc-2026-results/)
-- [What if your Virtual Data Room (VDR) was Android™ based?](https://ubuntu.com//blog/what-if-your-virtual-data-room-vdr-was-android-based)
 
 
