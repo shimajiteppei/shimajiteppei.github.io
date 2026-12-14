@@ -8,6 +8,9 @@ search:
 
 [osmos::feed](https://github.com/osmoscraft/osmosfeed)を参考に、GitHub Actionsで定期的にRSSを購読しています。
 
+### 20261214
+
+
 ### 20261213
 
 
@@ -182,7 +185,6 @@ search:
 
 
 - [Why It Takes 3000 Commits to Bring Valhalla’s Value Objects to the JDK](https://inside.java/2026/11/16/devoxxbelgium-valhalla-value-objects/)
-- [Announcing Oracle WebLogic Server and Coherence 26](https://inside.java/2026/11/12/announcing-oracle-weblogic-server-and-coherence-26/)
 - [Enabling the parallel frontend on nightly](https://blog.rust-lang.org/2026/11/16/enabling-parallel-frontend-on-nightly/)
 
 
@@ -199,11 +201,5 @@ search:
 
 
 - [From desktop to cloud to road](https://ubuntu.com//blog/from-desktop-to-cloud-to-road)
-
-
-### 20261112
-
-
-- [Announcing Rust 1.100.0](https://blog.rust-lang.org/2026/11/12/Rust-1.100.0/)
 
 
