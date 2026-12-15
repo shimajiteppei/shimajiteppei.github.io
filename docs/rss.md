@@ -8,7 +8,17 @@ search:
 
 [osmos::feed](https://github.com/osmoscraft/osmosfeed)を参考に、GitHub Actionsで定期的にRSSを購読しています。
 
+### 20261215
+
+
+- [Training Java: Ahead of Time Updates from Project Leyden](https://inside.java/2026/12/14/training-java-ahead-of-time-updates/)
+
+
 ### 20261214
+
+
+- [Kotlin Toolchain 0.15: Kotlin 2.5 and KAR Format Support](https://blog.jetbrains.com/kotlin/2026/12/kotlin-toolchain-0-15-kotlin-2-5-and-kar-format-support/)
+- [Compose Multiplatform Turns 5: Stories From the Team and the Community](https://blog.jetbrains.com/kotlin/2026/12/compose-multiplatform-turns-5-stories-from-the-team-and-the-community/)
 
 
 ### 20261213
@@ -195,11 +205,5 @@ search:
 
 
 - [Adaptive Heap Sizing + Numeric Conversion + Primitive Patterns - Inside Java Newscast #117](https://inside.java/newscast/117/)
-
-
-### 20261113
-
-
-- [From desktop to cloud to road](https://ubuntu.com//blog/from-desktop-to-cloud-to-road)
 
 
