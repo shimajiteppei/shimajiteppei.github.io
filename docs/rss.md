@@ -8,9 +8,13 @@ search:
 
 [osmos::feed](https://github.com/osmoscraft/osmosfeed)を参考に、GitHub Actionsで定期的にRSSを購読しています。
 
+### 20261216
+
+
 ### 20261215
 
 
+- [How Kotlin developers are using AI today](https://blog.jetbrains.com/kotlin/2026/12/how-kotlin-developers-are-using-ai-today/)
 - [Training Java: Ahead of Time Updates from Project Leyden](https://inside.java/2026/12/14/training-java-ahead-of-time-updates/)
 
 
@@ -199,11 +203,5 @@ search:
 
 
 ### 20261115
-
-
-### 20261114
-
-
-- [Adaptive Heap Sizing + Numeric Conversion + Primitive Patterns - Inside Java Newscast #117](https://inside.java/newscast/117/)
 
 
