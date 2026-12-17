@@ -8,7 +8,19 @@ search:
 
 [osmos::feed](https://github.com/osmoscraft/osmosfeed)を参考に、GitHub Actionsで定期的にRSSを購読しています。
 
+### 20261217
+
+
+- [Episode 78 “AI Transformation Strategies” [I/O]](https://inside.java/podcast/78/)
+- [Announcing rustup 1.29.4](https://blog.rust-lang.org/2026/12/17/Rustup-1.29.4/)
+- [Ubuntu for robotics demo part 2: how to manage robot fleets and updates on Ubuntu](https://ubuntu.com//blog/ubuntu-for-robotics-demo-part-2-how-to-manage-robot-fleets-and-updates-on-ubuntu)
+- [Ubuntu Summit 26.10 is a wrap. Here&amp;#8217;s to 27.04!](https://ubuntu.com//blog/ubuntu-summit-26-10-is-a-wrap-heres-to-27-04)
+
+
 ### 20261216
+
+
+- [Introducing Kotlin Long-Term Security Support](https://blog.jetbrains.com/kotlin/2026/12/introducing-kotlin-long-term-security-support/)
 
 
 ### 20261215
@@ -200,8 +212,5 @@ search:
 
 - [Why It Takes 3000 Commits to Bring Valhalla’s Value Objects to the JDK](https://inside.java/2026/11/16/devoxxbelgium-valhalla-value-objects/)
 - [Enabling the parallel frontend on nightly](https://blog.rust-lang.org/2026/11/16/enabling-parallel-frontend-on-nightly/)
-
-
-### 20261115
 
 
