@@ -8,6 +8,14 @@ search:
 
 [osmos::feed](https://github.com/osmoscraft/osmosfeed)を参考に、GitHub Actionsで定期的にRSSを購読しています。
 
+### 20261218
+
+
+- [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/)
+- [crates.io: API changes for crate versions](https://blog.rust-lang.org/2026/12/18/crates-io-api-crate-versions/)
+- [Introducing Ubuntu images optimized for Google Cloud Accelerator-optimized machine family, powered by NVIDIA GPUs](https://ubuntu.com//blog/introducing-ubuntu-images-optimized-for-google-cloud-accelerator-optimized-machine-family-powered-by-nvidia-gpus)
+
+
 ### 20261217
 
 
@@ -205,12 +213,5 @@ search:
 
 
 ### 20261117
-
-
-### 20261116
-
-
-- [Why It Takes 3000 Commits to Bring Valhalla’s Value Objects to the JDK](https://inside.java/2026/11/16/devoxxbelgium-valhalla-value-objects/)
-- [Enabling the parallel frontend on nightly](https://blog.rust-lang.org/2026/11/16/enabling-parallel-frontend-on-nightly/)
 
 
