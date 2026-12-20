@@ -8,6 +8,9 @@ search:
 
 [osmos::feed](https://github.com/osmoscraft/osmosfeed)を参考に、GitHub Actionsで定期的にRSSを購読しています。
 
+### 20261220
+
+
 ### 20261219
 
 
@@ -206,9 +209,5 @@ search:
 
 
 - [The AI factory stack](https://www.thoughtworks.com/insights/blog/machine-learning-and-ai/ai-factory-stack)
-- [Automating bare metal infrastructure in FIPS-regulated environments with MAAS](https://ubuntu.com//blog/automating-bare-metal-infrastructure-in-fips-regulated-environments-with-maas)
-
-
-### 20261118
 
 
