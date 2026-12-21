@@ -8,6 +8,13 @@ search:
 
 [osmos::feed](https://github.com/osmoscraft/osmosfeed)を参考に、GitHub Actionsで定期的にRSSを購読しています。
 
+### 20261221
+
+
+- [Beyond Java’s Vector API: A Quest for a Lower Level API](https://inside.java/2026/12/21/beyond-java-vector-api/)
+- [Program management in Fall 2026](https://blog.rust-lang.org/inside-rust/2026/12/21/program-management-2026-fall/)
+
+
 ### 20261220
 
 
@@ -203,11 +210,5 @@ search:
 
 
 - [JEP targeted to JDK 28: 547: Lazy Constants (4th Preview)](https://inside.java/2026/11/20/jep547-target-jdk28/)
-
-
-### 20261119
-
-
-- [The AI factory stack](https://www.thoughtworks.com/insights/blog/machine-learning-and-ai/ai-factory-stack)
 
 
