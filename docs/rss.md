@@ -8,6 +8,9 @@ search:
 
 [osmos::feed](https://github.com/osmoscraft/osmosfeed)を参考に、GitHub Actionsで定期的にRSSを購読しています。
 
+### 20261222
+
+
 ### 20261221
 
 
@@ -204,11 +207,5 @@ search:
 
 
 - [JavaOne 2027 &amp; Java 28 Value Objects - Inside Java Newsletter](https://inside.java/2026/11/21/inside-java-newsletter/)
-
-
-### 20261120
-
-
-- [JEP targeted to JDK 28: 547: Lazy Constants (4th Preview)](https://inside.java/2026/11/20/jep547-target-jdk28/)
 
 
