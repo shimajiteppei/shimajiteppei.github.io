@@ -8,6 +8,9 @@ search:
 
 [osmos::feed](https://github.com/osmoscraft/osmosfeed)を参考に、GitHub Actionsで定期的にRSSを購読しています。
 
+### 20261223
+
+
 ### 20261222
 
 
@@ -201,11 +204,5 @@ search:
 
 
 - [15 years of long term support for bare metal automation with MAAS](https://ubuntu.com//blog/15-years-of-long-term-support-for-bare-metal-automation-with-maas)
-
-
-### 20261121
-
-
-- [JavaOne 2027 &amp; Java 28 Value Objects - Inside Java Newsletter](https://inside.java/2026/11/21/inside-java-newsletter/)
 
 
