@@ -8,6 +8,12 @@ search:
 
 [osmos::feed](https://github.com/osmoscraft/osmosfeed)を参考に、GitHub Actionsで定期的にRSSを購読しています。
 
+### 20261224
+
+
+- [Announcing Rust 1.101.0](https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/)
+
+
 ### 20261223
 
 
@@ -198,11 +204,5 @@ search:
 - [Rust All Hands 2027](https://blog.rust-lang.org/inside-rust/2026/11/23/all-hands-2027/)
 - [Understanding the context development lifecycle](https://www.thoughtworks.com/insights/blog/generative-ai/understanding-context-development-lifecycle)
 - [Automating encryption at rest with Canonical’s Charmed MongoDB](https://ubuntu.com//blog/encryption-at-rest-with-charmed-mongodb)
-
-
-### 20261122
-
-
-- [15 years of long term support for bare metal automation with MAAS](https://ubuntu.com//blog/15-years-of-long-term-support-for-bare-metal-automation-with-maas)
 
 
