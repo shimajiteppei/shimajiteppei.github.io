@@ -8,6 +8,12 @@ search:
 
 [osmos::feed](https://github.com/osmoscraft/osmosfeed)を参考に、GitHub Actionsで定期的にRSSを購読しています。
 
+### 20261226
+
+
+- [What’s happening with Project Amber?](https://inside.java/2026/12/26/project-amber-whats-happening/)
+
+
 ### 20261225
 
 
@@ -191,11 +197,5 @@ search:
 
 - [Kotlin Heroes: Episode 15 – Anniversary Edition](https://blog.jetbrains.com/kotlin/2026/11/kotlin-heroes-episode-15-anniversary-edition/)
 - [JDK 28: New jlink Security Properties Plugin - Quality Outreach Heads-up](https://inside.java/2026/11/25/quality-heads-up/)
-
-
-### 20261124
-
-
-- [Tutorial: Advanced Accessibility in JavaFX](https://inside.java/2026/11/24/advanced-a11y-javafx-tutorial/)
 
 
