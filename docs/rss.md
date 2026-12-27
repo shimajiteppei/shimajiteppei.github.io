@@ -8,6 +8,9 @@ search:
 
 [osmos::feed](https://github.com/osmoscraft/osmosfeed)を参考に、GitHub Actionsで定期的にRSSを購読しています。
 
+### 20261227
+
+
 ### 20261226
 
 
@@ -190,12 +193,5 @@ search:
 
 
 - [Episode 76 “Java in the Age of AI” [AtA]](https://inside.java/podcast/76/)
-
-
-### 20261125
-
-
-- [Kotlin Heroes: Episode 15 – Anniversary Edition](https://blog.jetbrains.com/kotlin/2026/11/kotlin-heroes-episode-15-anniversary-edition/)
-- [JDK 28: New jlink Security Properties Plugin - Quality Outreach Heads-up](https://inside.java/2026/11/25/quality-heads-up/)
 
 
