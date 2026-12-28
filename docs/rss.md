@@ -8,6 +8,9 @@ search:
 
 [osmos::feed](https://github.com/osmoscraft/osmosfeed)を参考に、GitHub Actionsで定期的にRSSを購読しています。
 
+### 20261228
+
+
 ### 20261227
 
 
@@ -185,13 +188,6 @@ search:
 
 
 - [Introducing the Kotlin Security Newsletter](https://blog.jetbrains.com/kotlin/2026/11/introducing-the-kotlin-security-newsletter/)
-- [Advent of Code 2026: ’Tis the Season to Code in Kotlin](https://blog.jetbrains.com/kotlin/2026/11/advent-of-code-2026-in-kotlin/)
 - [Announcing Rust 1.100.1](https://blog.rust-lang.org/2026/11/27/Rust-1.100.1/)
-
-
-### 20261126
-
-
-- [Episode 76 “Java in the Age of AI” [AtA]](https://inside.java/podcast/76/)
 
 
