@@ -8,6 +8,12 @@ search:
 
 [osmos::feed](https://github.com/osmoscraft/osmosfeed)を参考に、GitHub Actionsで定期的にRSSを購読しています。
 
+### 20261229
+
+
+- [Episode 79 “String Templates Are Hard” [AtA]](https://inside.java/podcast/79/)
+
+
 ### 20261228
 
 
@@ -182,12 +188,5 @@ search:
 
 
 ### 20261128
-
-
-### 20261127
-
-
-- [Introducing the Kotlin Security Newsletter](https://blog.jetbrains.com/kotlin/2026/11/introducing-the-kotlin-security-newsletter/)
-- [Announcing Rust 1.100.1](https://blog.rust-lang.org/2026/11/27/Rust-1.100.1/)
 
 
