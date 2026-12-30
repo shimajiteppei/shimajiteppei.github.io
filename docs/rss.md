@@ -8,6 +8,9 @@ search:
 
 [osmos::feed](https://github.com/osmoscraft/osmosfeed)を参考に、GitHub Actionsで定期的にRSSを購読しています。
 
+### 20261230
+
+
 ### 20261229
 
 
@@ -185,8 +188,5 @@ search:
 
 
 - [Transforming JVM Memory Troubleshooting: AI Agents and LangChain4j in Action](https://inside.java/2026/11/29/jvm-memory-debugging/)
-
-
-### 20261128
 
 
