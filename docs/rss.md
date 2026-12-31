@@ -8,6 +8,9 @@ search:
 
 [osmos::feed](https://github.com/osmoscraft/osmosfeed)を参考に、GitHub Actionsで定期的にRSSを購読しています。
 
+### 20261231
+
+
 ### 20261230
 
 
@@ -182,11 +185,5 @@ search:
 
 - [Kodee’s Kotlin Roundup: Build Your Next App With One Prompt, a New Coroutines Course, and Kotlin on LinkedIn](https://blog.jetbrains.com/kotlin/2026/11/kodee-s-kotlin-roundup-build-your-next-app-with-one-prompt-a-new-coroutines-course-and-kotlin-on-linkedin/)
 - [JDK 28: jlink strip-debug Plugin Filters External Debug Symbols - Quality Outreach Heads-up](https://inside.java/2026/11/30/quality-heads-up/)
-
-
-### 20261129
-
-
-- [Transforming JVM Memory Troubleshooting: AI Agents and LangChain4j in Action](https://inside.java/2026/11/29/jvm-memory-debugging/)
 
 
