@@ -8,6 +8,9 @@ search:
 
 [osmos::feed](https://github.com/osmoscraft/osmosfeed)を参考に、GitHub Actionsで定期的にRSSを購読しています。
 
+### 20270101
+
+
 ### 20261231
 
 
@@ -178,12 +181,5 @@ search:
 
 
 - [Compose Multiplatform 1.13.0 Released](https://blog.jetbrains.com/kotlin/2026/12/compose-multiplatform-1-13-0/)
-
-
-### 20261130
-
-
-- [Kodee’s Kotlin Roundup: Build Your Next App With One Prompt, a New Coroutines Course, and Kotlin on LinkedIn](https://blog.jetbrains.com/kotlin/2026/11/kodee-s-kotlin-roundup-build-your-next-app-with-one-prompt-a-new-coroutines-course-and-kotlin-on-linkedin/)
-- [JDK 28: jlink strip-debug Plugin Filters External Debug Symbols - Quality Outreach Heads-up](https://inside.java/2026/11/30/quality-heads-up/)
 
 
